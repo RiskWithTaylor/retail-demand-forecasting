@@ -24,3 +24,7 @@ The bundled data is synthetic. The command prints holdout MAE and creates `artif
 | `.github/workflows/` | GitHub Actions CI |
 
 See [data and evaluation notes](docs/methodology.md) for the input contract and baseline limits.
+
+## Run on GitHub Actions
+
+Open [Generate forecast CSV](https://github.com/RiskWithTaylor/retail-demand-forecasting/actions/workflows/forecast.yml), select **Run workflow**, and run it from `main`. Once the run succeeds, open its summary and select **retail-demand-forecast** under **Artifacts**. Extract `forecasts.csv` from the downloaded ZIP. The workflow uses the bundled synthetic data and retains the artifact for 30 days.
