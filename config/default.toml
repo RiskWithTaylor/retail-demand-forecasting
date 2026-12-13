@@ -1,0 +1,9 @@
+[data]
+csv = "data/sample/sales.csv"
+database = "artifacts/sales.sqlite"
+forecast_csv = "artifacts/forecasts.csv"
+
+[forecast]
+season = 7
+holdout = 7
+horizon = 7
